@@ -9,6 +9,7 @@ Sinon, vous pourrez toujours me retrouver sur la Faille de l'invocateur, dans l'
 <p align="center">
   <img src="assets/jro-terminal.gif" alt="Animation de terminal affichant JRO" />
 </p>
+
 ## Stack & Compétences
 
 <p>
